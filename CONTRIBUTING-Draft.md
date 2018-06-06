@@ -6,13 +6,13 @@ This project will follow the [Gitflow Workflow].
 ## Pull Request Process
 1. When your feature/fix is complete create a pull request to merge your barnch
 into `develop`
-2. Use a title that reflects the work done and a summary to give context on the change [2].
+2. Use a title that reflects the work done and a summary to give context on the change [^2].
   If it is a visual change, including a screenshot may be helpful.
 3. Request the review of relevant developers. A minimum of two approving reviews
   are required.
 
 ## Styleguides
-### Git Commit Messages [1]
+### Git Commit Messages [^1]
 1. Separate subject from body with a blank line
 2. Limit the subject line to 72 characters or less
 3. Capitalize the subject line
@@ -49,8 +49,8 @@ Team [docks-api]:
 ## Testing
 - Unit tests should accompany all code and is to be written by the developer implementing the feature/fix.
 
-[1]: https://chris.beams.io/posts/git-commit/
-[2]: https://gist.github.com/mikepea/863f63d6e37281e329f8
+[^1]: https://chris.beams.io/posts/git-commit/
+[^2]: https://gist.github.com/mikepea/863f63d6e37281e329f8
 [Gitflow Workflow]: https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow
 [Angular Style Guide]: https://angular.io/guide/styleguide
 [eslint-config-google]: https://github.com/google/eslint-config-google
