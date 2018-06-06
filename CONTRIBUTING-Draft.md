@@ -37,14 +37,14 @@ and [docks-api]. Team members will primarily focus on their assigned repository
 but are encouraged to contribute to the other repositories as well.
 
 Team [docks-ui]:
-  - @annamarieHelberg
-  - @CDuPlooy
-  - @FJMentz
-  - @Paulo-W
+  - [@annamarieHelberg](https://github.com/annamarieHelberg)
+  - [@CDuPlooy](https://github.com/CDuPlooy)
+  - [@FJMentz](https://github.com/FJMentz)
+  - [@Paulo-W](https://github.com/Paulo-W)
 
 Team [docks-api]:
-  - @devosray
-  - @egeldenhuys
+  - [@devosray](https://github.com/devosray)
+  - [@egeldenhuys](https://github.com/egeldenhuys)
 
 ## Testing
 - Unit tests should accompany all code and is to be written by the developer implementing the feature/fix.
@@ -56,3 +56,4 @@ Team [docks-api]:
 [eslint-config-google]: https://github.com/google/eslint-config-google
 [docks-ui]: https://github.com/TripleParity/docks-ui
 [docks-api]: https://github.com/TripleParity/docks-api
+[annamarieHelberg]: https://github.com/annamarieHelberg
