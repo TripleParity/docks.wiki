@@ -30,7 +30,6 @@ Use the convention `my-new-feature-#62`
 ### JavaScript Styleguide
 - [eslint-config-google] will be used for [docks-api]
 
-
 ## Team Structure
 The team consists of 6 members and have been allocated between [docks-ui]
 and [docks-api]. Team members will primarily focus on their assigned repository
@@ -60,4 +59,3 @@ However please squash "Oops, fix typo" commits if they are not public history.
 [eslint-config-google]: https://github.com/google/eslint-config-google
 [docks-ui]: https://github.com/TripleParity/docks-ui
 [docks-api]: https://github.com/TripleParity/docks-api
-[annamarieHelberg]: https://github.com/annamarieHelberg
