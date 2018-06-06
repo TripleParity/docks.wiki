@@ -25,7 +25,7 @@ into `develop`
 Use the convention `my-new-feature-#62`
 
 ### Angular Styleguide
-- The [Angular Syle Guide] will be followed for [docks-ui]
+- The [Angular Style Guide] will be followed for [docks-ui]
 
 ### JavaScript Styleguide
 - [eslint-config-google] will be used for [docks-api]
