@@ -49,6 +49,10 @@ Team [docks-api]:
 ## Testing
 - Unit tests should accompany all code and is to be written by the developer implementing the feature/fix.
 
+## Commit Squashing
+Due to external requirements commits will and should not be squashed.
+However please squash "Oops, fix typo" commits if they are not public history.
+
 [^1]: https://chris.beams.io/posts/git-commit/
 [^2]: https://gist.github.com/mikepea/863f63d6e37281e329f8
 [Gitflow Workflow]: https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow
