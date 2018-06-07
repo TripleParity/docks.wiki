@@ -5,7 +5,7 @@
       a Stack file?
 - [ ] `Docker Swarm Manager` or `Docker Swarm Visualiser` or both?
 - [ ] Document each item in the roadmap
-
+- [ ] Allocate items from roadmap to milestones
 ----
 
 - [X] Unit testing on Travis CI
