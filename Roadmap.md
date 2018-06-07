@@ -1,0 +1,59 @@
+- [X] Unit testing on Travis CI
+- [X] Build Docker images
+- [ ] Integration testing on Travis CI
+  - [X] docks-api
+  - [ ] docks-ui
+- [X] Proxy Docker API requests using Docks API
+- [X] Working Angular prototype
+  - [X] Fetch containers from Docks API
+  - [X] Display containers
+  - [X] Start container
+  - [X] Stop container
+- [ ] Authentication
+  - [X] Check credentials in database to generate JWT
+  - [X] Only serve requests to docks-api with a valid JWT
+  - [X] Default `admin/admin` user
+  - [ ] Login page
+  - [ ] JWT injection for requests to docks-api
+- [ ] Deploy Docks on production environment
+- [ ] Services
+  - [X] View a list of Services
+  - [ ] View list of Tasks running in a Service
+  - [ ] Create Service
+  - [ ] Remove Service
+  - [X] View logs
+  - [ ] Inspect Service
+  - [ ] Update Service
+- [X] Tasks
+  - [X] View list of tasks running in the Swarm
+  - [ ] View list of running Tasks in a specific Service or Stack
+  - [X] View Task log
+- [ ] Nodes
+  - [ ] View list of nodes in the Swarm
+- [X] Volumes
+  - [X] View list of volumes
+- [ ] Networks
+  - [ ] View list of networks
+- [ ] Stacks
+  - [ ] View list of Stacks
+  - [ ] Deploy Stack
+  - [ ] View running Services in Stack
+  - [ ] Remove Stack
+- [ ] Authorization
+  - [ ] Roles:
+    - [ ] Admin
+    - [ ] Super User
+    - [ ] User
+    - [ ] Guest
+- [ ] User Management
+  - [ ] Create new user
+  - [ ] Change user password
+  - [ ] Delete user
+- [ ] Team Management
+  - [ ] Add `Team Leader` role
+  - [ ] Create team
+  - [ ] Add users to team
+  - [ ] Set roles on a team basis
+- [ ] Resource Management
+  - [ ] Assign resources to Teams
+- [ ] Two Factor Authentication
