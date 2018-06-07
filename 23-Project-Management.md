@@ -25,5 +25,24 @@ and we have sub project managers in both the front and back end. Decisions are m
 the managers and past down to the rest of the team. All team members can voice their 
 ideas to the relevant managers and then the managers, in turn can decide at a higher level 
 what implementations the team should follow.   
+
+
+## Risk Management 
+> - Risk Identification 
+> - Risk Analysis and Prioritizing 
+> - Risk Management Planning 
+> - Risk Resolution and Monitoring 
+
+### Risk Identification 
+> Universal project risks are risks that can occur to all projects while project-specific risks 
+are risks unique to a project. 
+
+### Docks Specific Risks
+> - A vulnerable Security: Docks will potentially contain all of a companies protected data 
+and hardware, therefore it must be secure and well protected. 
+> - Reporting inaccurate information: Since Docker will be handling sensitive and valuable 
+information for the company such as how much time a container has been active vs inactive. 
+> - A Non Intuitive user interface (UI): Since Docker is essentially a GUI for Docker Swarm.   
+> - etc etc   
  
   
