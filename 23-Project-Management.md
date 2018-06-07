@@ -38,11 +38,11 @@ what implementations the team should follow.
 are risks unique to a project. 
 
 ### Docks Specific Risks
-- A vulnerable Security: Docks will potentially contain all of a companies protected data 
+- **A vulnerable Security**: Docks will potentially contain all of a companies protected data 
 and hardware, therefore it must be secure and well protected. 
-- Reporting inaccurate information: Since Docker will be handling sensitive and valuable 
+- **Reporting inaccurate information**: Since Docker will be handling sensitive and valuable 
 information for the company such as how much time a container has been active vs inactive. 
-- A Non Intuitive user interface (UI): Since Docker is essentially a GUI for Docker Swarm.   
+- **A Non Intuitive user interface (UI)**: Since Docker is essentially a GUI for Docker Swarm.   
 - etc etc   
  
   
