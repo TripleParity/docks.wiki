@@ -1,3 +1,13 @@
+### TODO
+- [ ] Decide what information to display in the list view
+- [ ] Is a detailed view required? What information will be displayed?
+- [ ] Will we support updating services or should each Service be updating using
+      a Stack file?
+- [ ] `Docker Swarm Manager` or `Docker Swarm Visualiser` or both?
+- [ ] Document each item in the roadmap
+
+----
+
 - [X] Unit testing on Travis CI
 - [X] Build Docker images
 - [ ] Integration testing on Travis CI
