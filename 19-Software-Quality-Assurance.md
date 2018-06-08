@@ -1,26 +1,3 @@
-- [19.2 Software Quality Attributes](#192-software-quality-attributes)
-  - [Reliability](#reliability)
-  - [Robustness](#robustness)
-  - [Efficiency](#efficiency)
-  - [Interopability](#interopability)
-  - [Maintainability](#maintainability)
-  - [Testability](#testability)
-  - [Portability](#portability)
-  - [Reusability](#reusability)
-  - [Modularity](#modularity)
-  - [Cohesion](#cohesion)
-  - [Coupling](#coupling)
-- [19.3 Quality Measurements and Metrics](#193-quality-measurements-and-metrics)
-	- [19.3.1 Usefulness of Quality Measurements and Metrics](#1931-usefulness-of-quality-measurements-and-metrics)
-	- [19.3.2 Conventional Quality Metrics](#1932-conventional-quality-metrics)
-  	- [Requirements](#requirements)
-  	- [Design](#design)
-  	- [Implmentation Metrics](#implmentation-metrics)
-  	- [System Metrics](#system-metrics)
-	- [19.3.4 Object-Orientated Quality Metrics](#1934-object-orientated-quality-metrics)
-
-<!-- /TOC -->
-
 ## 19.2 Software Quality Attributes
 > A _software attribute_ describes, or characterises, one aspect of
 > interest in the software.
