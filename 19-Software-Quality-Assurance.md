@@ -1,3 +1,28 @@
+<!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->
+
+	- [19.2 Software Quality Attributes](#192-software-quality-attributes)
+			- [Reliability](#reliability)
+			- [Robustness](#robustness)
+			- [Efficiency](#efficiency)
+			- [Interopability](#interopability)
+			- [Maintainability](#maintainability)
+			- [Testability](#testability)
+			- [Portability](#portability)
+			- [Reusability](#reusability)
+			- [Modularity](#modularity)
+			- [Cohesion](#cohesion)
+			- [Coupling](#coupling)
+	- [19.3 Quality Measurements and Metrics](#193-quality-measurements-and-metrics)
+		- [19.3.1 Usefulness of Quality Measurements and Metrics](#1931-usefulness-of-quality-measurements-and-metrics)
+		- [19.3.2 Conventional Quality Metrics](#1932-conventional-quality-metrics)
+			- [Requirements](#requirements)
+			- [Design](#design)
+			- [Implmentation Metrics](#implmentation-metrics)
+			- [System Metrics](#system-metrics)
+		- [19.3.4 Object-Orientated Quality Metrics](#1934-object-orientated-quality-metrics)
+
+<!-- /TOC -->
+
 ## 19.2 Software Quality Attributes
 > A _software attribute_ describes, or characterises, one aspect of
 > interest in the software.
@@ -134,6 +159,64 @@ to standardise the measurements:
 
 > A _software metric_ is a standard software measurement ([^kung])
 
+Indicators can be derived from metrics.
+
+> An _indicator_ is a measurement or metric value, believed to have
+> a significant implication ([^kung])
+
+### 19.3.1 Usefulness of Quality Measurements and Metrics
+
+1. _Definition and use of indicators_. Measurements and metrics
+    can be used to compute specific values. These values can then
+    be used as indicators. For example if a function has more than 80 SLOC
+    then it considered difficult to maintain and should be refactored.
+2. _Directing valueable resources to critical areas_. Measurements, metrics and
+    indicators are usefull for identifying the areas that require more resources.
+    For example a complex module may require more time to test, or more time and
+    skill to develop.
+3. _Quantitative comparison of similar products_. If similar products differ greatly in
+    size, then it may be worth investigating why.
+4. _Quantitative assessment of improvement_. Having metrics allows us to measure
+    the change caused by new code, or by following a certain methodology.
+5. _Quantitative assessment of technology_. Does using Scite produce
+    better quality code compared to InteliJ?
+6. _Quantitative assessment of process improvement_. For example Capability Maturity
+    Model Integration requires quantitative measurements to determine the level
+    the organisation is operating at.
+
+### 19.3.2 Conventional Quality Metrics
+#### Requirements
+- Requirements unambiquity
+- Requirement Completeness
+- Requirements Correctness
+- Requirements Consistency
+
+#### Design
+- Fan In
+- Fan Out
+- Cohesion
+- Coupling
+- Modularity
+- Module Design Complexity
+- Design Complexity (tree)
+- Integration Complexity (minimum number of test cases required to test integration)
+
+#### Implmentation Metrics
+- Lines of code
+- Cyclomatic Complexity
+
+#### System Metrics
+- Reliability (MTBF = MTTF + MTTR)
+- Availability (= MTBF/(MTBF + MTTR))
+
+### 19.3.4 Object-Orientated Quality Metrics
+- Weighted Methods per Class. Sum of complexity metrics of methods in class
+- Depth of Inheritance Tree. The longest inheritance path from root to leaf
+- Number of Children. The number of immediate children
+- Coupling Between Object Classes. The number of classes it depends on
+- Response for a Class. Number of methods in a class + number of methods called
+    by the class
+- Lack of Cohesion in Methods
 
 [^iso9126-1]: https://www.iso.org/standard/22749.html
 [^kung]: #
