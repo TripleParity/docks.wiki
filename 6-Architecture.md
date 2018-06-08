@@ -31,3 +31,16 @@ update the GUI.
 data streams, called pipes, in a pipe line fashion. The output of one executable program is piped
 to the next.        
 
+
+##System Types 
+> The type of system significantly influences the modeling analysis, design, implementation, 
+and  testing of a system. The following are four types of commonly seen systems. 
+- Interactive subsystems
+- Event-driven subsystems 
+- Transformational subsystem 
+- Database subsystem
+
+### Interactive 
+>       
+
+
