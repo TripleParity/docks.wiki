@@ -1,0 +1,2 @@
+## Software Testing 
+> is a dynamic validation activity to detect defects and undesirable behavior in the software being tested, and demonstrate that the software satisfies it's requirements and restraints. 
