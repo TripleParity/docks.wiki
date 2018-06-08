@@ -31,7 +31,7 @@
 
 ### 20.4.4 Testing loops
 
->- ** Testing simple loops**
+>- **Testing simple loops**
 >   1. skip the loop
 >   2. 1 pass
 >   3. 2 passes
