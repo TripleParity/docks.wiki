@@ -12,7 +12,7 @@ Code that does not pass the linting performed by the tools
 automatically fail and cannot be included in the `develop` branch.
 
 System Architect:
-- Does the code implement the required functionaliy?
+- Does the code implement the required functionality?
 - Are there any security risks?
 - Are there any architectural problems? Can a design pattern be applied?
 - Will there be configuration problems when deploying?
