@@ -1,3 +1,17 @@
+<!-- TOC depthFrom:1 depthTo:3 withLinks:1 updateOnSave:1 orderedList:0 -->
+
+	- [19.2 Software Quality Attributes](#192-software-quality-attributes)
+	- [19.3 Quality Measurements and Metrics](#193-quality-measurements-and-metrics)
+		- [19.3.1 Usefulness of Quality Measurements and Metrics](#1931-usefulness-of-quality-measurements-and-metrics)
+		- [19.3.2 Conventional Quality Metrics](#1932-conventional-quality-metrics)
+		- [19.3.4 Object-Orientated Quality Metrics](#1934-object-orientated-quality-metrics)
+	- [19.4 Software Verification and Validation](#194-software-verification-and-validation)
+		- [19.4.1 Inspection](#1941-inspection)
+		- [19.4.2 Walkthrough](#1942-walkthrough)
+		- [19.4.3 Peer Review](#1943-peer-review)
+	- [19.5 Verifiation and Validation in the Life Cycle](#195-verifiation-and-validation-in-the-life-cycle)
+
+<!-- /TOC -->
 ## 19.2 Software Quality Attributes
 > A _software attribute_ describes, or characterises, one aspect of
 > interest in the software.
@@ -192,6 +206,83 @@ Indicators can be derived from metrics.
 - Response for a Class. Number of methods in a class + number of methods called
     by the class
 - Lack of Cohesion in Methods
+
+## 19.4 Software Verification and Validation
+- **Verification**: Are we building the product right?
+- **Validation**: Are we building the right product?
+
+### 19.4.1 Inspection
+- Static analysis of code, artifacts, requirements specification ... test cases.
+- Detects common error and anomalies such:
+  - Unintialized values
+  - Uncaught exceptions
+  - Errors in arithmetic
+  - Missing or inconsistent bussiness logic
+- Detects everything your linter usually nags you about
+- Technical staff review
+
+### 19.4.2 Walkthrough
+- Developer reads through the product while the team asks questions
+- **Applicable** to expanded use case specifications, UI designs, program source code,
+  dynamic pages
+- **Effective** for gaining insight into complex functionality.
+- **Participants:** Three to five technical staff members
+- **Procedure**:
+  1. Product overview presented
+  2. Developer loudly reads through product and provides explanations.
+      Team members ask questions and raise doubts. Developer answers
+      questions and provides justifications. Action items are identified
+      and recorded. Developer is given a deadline to fix issues.
+  3. Developer fixes problems, produces a summary list and obtains approval
+      from participants.
+
+### 19.4.3 Peer Review
+Product is review by peers, guided by a list of review questions, designed
+to qualitatively asses aspects of the product. Assessment may vary between
+peers due to technical background and expertise.
+
+- **Applicable to**: Everything
+- **Effectiveness**: Good for detecting problems that require human intelligence
+- **Participants**: Three to fice reviewers with the required background or expertise
+
+Procedure:
+1. Product overview is presented to reviewers. Workable units are assigned to
+    reviewers to review
+2. Guided by review questions, reviewers evaluate the product independently
+3. At review meeting, reviewers present their comments and suggestions.
+    Developer answers questions and clarifies doubts. Improvements are discussed
+    and the developer is given a deadline to implement the feedback.
+4. The developer fixes issues and implements feedback. A summary of solutions
+    are presented to the reviewers. Reviewers then accept or request additional
+    changes
+5. A second review meeting may be required, in which case the process is repeated
+
+## 19.5 Verifiation and Validation in the Life Cycle
+#### Requirements phase
+- Requirements review, inspection, walkthrough and prototyping techniques are used.
+- Requirements reviews:
+  - Technical review
+  - customer review
+  - Expert review
+- Technical review can be combined with inspection and peer review to check the requirements
+    for the following:
+  - _Completeness_: Important application and domain specific concepts should be
+    defined, customer needs should be addressed, important bussiness cases,
+    and bussiness rules should be complete.
+  - _Consistency_: Concepts and rules should be defined consistently.
+  - _Unambiquity_: Concepts and rules should be described clearly and accurately.
+  - _Traceability_: Lower level requirements should correspond to higher level
+    requirements, and use case tracability matrix reflects this.
+  - _Feasibility_: The team should be able to deliver the system that satisfies
+    the requirements within time and budget constraints
+- Prototyping may be usefull to gather feedback from the customer.
+- Prototypes can also assess the feasibility of the system
+
+#### Design Phase
+Read the textbook...
+
+#### Implementation Phase
+Read the textbook...
 
 [^iso9126-1]: https://www.iso.org/standard/22749.html
 [^kung]: #
