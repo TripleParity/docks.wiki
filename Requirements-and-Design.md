@@ -19,7 +19,7 @@ The purpose of this document is to explore the requirements of the project and p
 
 ## Docker Requirements
 ### Create
-- [ ] Deploy stack
+- [ ] [Deploy stack](#deploy-stack)
 - [ ] Deploy service
 - [ ] Create network
 - [ ] Create volume
@@ -61,24 +61,6 @@ The purpose of this document is to explore the requirements of the project and p
     - Availability
     - Manager Status
     - Engine version
-    
-### Configuring Stacks and Services
-One way is to provide a form for setting up and modifying stacks and services, however given the amount of options this would be unreasonable.
-
-A better solution would be to use a compose file for stacks and services.
-This gives the user full flexibility to deploy whatever they want and also to use existing compose files. Stand alone services created using a compose file can be tagged by Docks to exclude being listed in the stacks view. 
-
-### Potential Problems and Solutions
-#### Updating services outside of Docks
-- Storing the compose file in the database and then having the stack/service manually rolled back. Perhaps associate the config with the service version
-    - The service contains a `PreviousSpec` section in the inspection.
-    - When a config is modified using the Docks interface, and updated at field is stored with the file. This can then be compared with the service's updated at. If the services was updated outside of Docks we can notify the user that the config on Docks might not be the latest - they should consult the system administrator.
-
-#### Using existing networks in compose file
-Some services may require attaching to an existing network that is created outside of docker-compose
-
-We need to provide an interface for creating networks.
-Perhaps auto generate a form from JSON schema?
 
 ## Security Requirements
 - [ ] Only authenticated users may communicate with Docks API
@@ -113,3 +95,23 @@ Perhaps auto generate a form from JSON schema?
 - [ ] User can change own password
 - [ ] Admin can change other's password
 - [ ] Delete user
+
+## Design
+### Configuring Stacks and Services
+One way is to provide a form for setting up and modifying stacks and services, however given the amount of options this would be unreasonable.
+
+A better solution would be to use a compose file for stacks and services.
+This gives the user full flexibility to deploy whatever they want and also to use existing compose files. Stand alone services created using a compose file can be tagged by Docks to exclude being listed in the stacks view. 
+
+### Updating services outside of Docks
+- Storing the compose file in the database and then having the stack/service manually rolled back. Perhaps associate the config with the service version
+    - The service contains a `PreviousSpec` section in the inspection.
+    - When a config is modified using the Docks interface, and updated at field is stored with the file. This can then be compared with the service's updated at. If the services was updated outside of Docks we can notify the user that the config on Docks might not be the latest - they should consult the system administrator.
+
+### Using existing networks in compose file
+Some services may require attaching to an existing network that is created outside of docker-compose
+
+We need to provide an interface for creating networks.
+Perhaps auto generate a form from JSON schema?
+
+### Deploy Stack
