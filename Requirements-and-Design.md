@@ -1,4 +1,4 @@
-The purpose of this document is to explore the requirements of the project and provide potential solutions.
+The purpose of this document is to explore the requirements of the project and provide potential solutions. Issues will be created based on this document. It can be seen as a seed for issues and discussions and does not reflect the final implementation or requirements.
 
 **Note:** [Docker Engine API 1.24](https://docs.docker.com/engine/api/v1.24/) will be considered in writing this document as it is the latest version that does not throw JavaScript errors when viewing. If it works on your system let us know!
 
@@ -19,7 +19,7 @@ The purpose of this document is to explore the requirements of the project and p
 ## Docks UI
 - Provides an interface for Docks API
 
-## Docker Requirements
+## Docker Based Requirements
 ### Create
 - [ ] [Deploy stack](#deploy-stack)
 - [ ] [Deploy service](#deploy-service)
@@ -39,7 +39,7 @@ The purpose of this document is to explore the requirements of the project and p
 
 ### Remove
 - [ ] Remove stack
-- [ ] Remove service
+- [X] Remove service
 - [ ] Remove network
 - [ ] Remove volume
 
@@ -47,22 +47,22 @@ The purpose of this document is to explore the requirements of the project and p
 - [ ] View stacks in swarm
     - Stack name
     - Number of services
-- [ ] View services in swarm
+- [X] View services in swarm
     - Service name
     - Associated stack
     - Replicas
     - Image
 - [ ] View tasks in a service
-- [ ] View tasks in the swarm
+- [X] View tasks in the swarm
     - Perhaps only view the latest version of the task?
 - [ ] View networks
     - Name
     - Driver
     - Scope
-- [ ] View volumes
+- [X] View volumes
     - Name
     - Driver
-- [ ] View logs for service
+- [X] View logs for service
 - [ ] View logs for task
 - [ ] View nodes in the swarm
     - Hostname
@@ -72,7 +72,8 @@ The purpose of this document is to explore the requirements of the project and p
     - Engine version
 
 ## Security Requirements
-- [ ] Only authenticated users may communicate with Docks API
+- [X] Only authenticated users may communicate with Docks API
+- [ ] Access control for operations
 - [ ] Users may only perform operations for which they are authorized
 - [ ] Audit log
 - [ ] Two Factor Authentication
@@ -80,19 +81,19 @@ The purpose of this document is to explore the requirements of the project and p
 
 ## Team Requirements
 - [ ] Team based roles
-    - Team Leader
+    - [ ] Team Leader
         - Create and add users into managed team
-    - Super User
+    - [ ] Super User
         - Deploy and remove
         - Bind mounts
-    - Normal User
+    - [ ] Normal User
         - Deploy and remove
-    - Guest
+    - [ ] Guest
         - No access to sensitive information
         - Cannot deploy or remove
         - Should only be able to view
 - [ ] Global roles
-    - Admin
+    - [ ] Admin
         - No restrictions - can modify any resource
         - Treat as `root`
         - Change potential Docks settings
@@ -104,6 +105,16 @@ The purpose of this document is to explore the requirements of the project and p
 - [ ] User can change own password
 - [ ] Admin can change other's password
 - [ ] Delete user
+
+## [WIP] Derived component requirements
+### Docks API
+- [ ] Provide API to deploy stack, given: [(deploy stack)](#deploy-stack)
+    - Stack file
+    - Stack name
+
+### Docks UI
+- [ ] Upload stack file [(deploy stack)](#deploy-stack)
+- [ ] Create stack file using text area [(deploy stack)](#deploy-stack)
 
 ## Design
 ### Configuring Stacks and Services
@@ -137,15 +148,6 @@ It will be most flexible to allow the user also to retrieve the stack file from 
 Error handling needs to be considered as well - the CLI is required on the host. Stack file errors need to be reported from the CLI to the user.
 
 See Updating stack for more detail.
-
-#### Docks API
-- [ ] Provide API to deploy stack
-    - Stack file
-    - Stack name
-
-#### Docks UI
-- [ ] Upload stack file
-- [ ] Create stack file using text area
 
 ### Deploy Service
 Due to the flexible configuration allowed for services, it would be easiest to also use stack files for deploying standalone services.
