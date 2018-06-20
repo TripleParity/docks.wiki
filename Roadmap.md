@@ -19,13 +19,13 @@
   - [X] Display containers
   - [X] Start container
   - [X] Stop container
-- [ ] Authentication
+- [X] Authentication
   - [X] Check credentials in database to generate JWT
   - [X] Only serve requests to docks-api with a valid JWT
   - [X] Default `admin/admin` user
-  - [ ] Login page
-  - [ ] JWT injection for requests to docks-api
-- [ ] Deploy Docks on production environment
+  - [X] Login page
+  - [X] JWT injection for requests to docks-api
+- [X] Deploy Docks on production environment
 - [ ] Services
   - [X] View a list of Services
   - [ ] View list of Tasks running in a Service
