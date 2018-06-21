@@ -1,3 +1,10 @@
+TODO:
+- [ ] Discuss each requirement and create derived requirements
+- [ ] Decide whether to create issues spawned from this document or keep this document intact
+- [ ] Decide on input method for [Deploy Service](#deploy-service)
+
+----
+
 The purpose of this document is to explore the requirements of the project and provide potential solutions. Issues will be created based on this document. It can be seen as a seed for issues and discussions and does not reflect the final implementation or requirements.
 
 **Note:** [Docker Engine API 1.24](https://docs.docker.com/engine/api/v1.24/) will be considered in writing this document as it is the latest version that does not throw JavaScript errors when viewing. If it works on your system let us know!
@@ -10,22 +17,13 @@ The purpose of this document is to explore the requirements of the project and p
 ## The Solution
 - Expose the essential management functions using a web interface
 
-## Docks API
-- Adds layer of authentication and authorization to the Docker API
-- User management
-- Stack and service config management
-- Expose functionality that requires multiple requests to Docker API
-
-## Docks UI
-- Provides an interface for Docks API
-
 ## Docker Based Requirements
 ### Create
-- [ ] [Deploy stack](#deploy-stack)
-- [ ] [Deploy service](#deploy-service)
-- [ ] Create network
-- [ ] Create volume
-- [ ] Pre configured stacks, EG:
+- [ ] [Deploy stack](#deploy-stack) - 0
+- [ ] [Deploy service](#deploy-service) - 0
+- [ ] Create network - 0
+- [ ] Create volume - 1
+- [ ] Pre configured stacks, EG: - 1
     - Traefik
     - Prometheus
     - Postgres
@@ -34,37 +32,37 @@ The purpose of this document is to explore the requirements of the project and p
     - fail2ban?
 
 ### Update
-- [ ] Update stack
-- [ ] Update service
+- [ ] Update stack - 0
+- [ ] Update service - 0
 
 ### Remove
-- [ ] Remove stack
-- [X] Remove service
-- [ ] Remove network
-- [ ] Remove volume
+- [ ] Remove stack - 0
+- [X] Remove service - 0
+- [ ] Remove network - 0
+- [ ] Remove volume - 1
 
 ### View
-- [ ] View stacks in swarm
+- [ ] View stacks in swarm - 0
     - Stack name
     - Number of services
-- [X] View services in swarm
+- [X] View services in swarm - 0
     - Service name
     - Associated stack
     - Replicas
     - Image
-- [ ] View tasks in a service
-- [X] View tasks in the swarm
+- [ ] View tasks in a service - 0
+- [X] View tasks in the swarm - 1
     - Perhaps only view the latest version of the task?
-- [ ] View networks
+- [ ] View networks - 1
     - Name
     - Driver
     - Scope
-- [X] View volumes
+- [X] View volumes - 1
     - Name
     - Driver
-- [X] View logs for service
-- [ ] View logs for task
-- [ ] View nodes in the swarm
+- [X] View logs for service - 0
+- [ ] View logs for task - 0
+- [ ] View nodes in the swarm - 0
     - Hostname
     - Status
     - Availability
@@ -72,15 +70,15 @@ The purpose of this document is to explore the requirements of the project and p
     - Engine version
 
 ## Security Requirements
-- [X] Only authenticated users may communicate with Docks API
-- [ ] Access control for operations
-- [ ] Users may only perform operations for which they are authorized
-- [ ] Audit log
-- [ ] Two Factor Authentication
-- [ ] Ability to use fail2ban to prevent brute force attacks
+- [X] Only authenticated users may communicate with Docks API - 0
+- [ ] Access control for operations - 2
+- [ ] Users may only perform operations for which they are authorized - 2
+- [ ] Audit log - 0
+- [ ] Two Factor Authentication - 3
+- [ ] Ability to use fail2ban to prevent brute force attacks - 0
 
 ## Team Requirements
-- [ ] Team based roles
+- [ ] Team based roles - 2
     - [ ] Team Leader
         - Create and add users into managed team
     - [ ] Super User
@@ -92,19 +90,19 @@ The purpose of this document is to explore the requirements of the project and p
         - No access to sensitive information
         - Cannot deploy or remove
         - Should only be able to view
-- [ ] Global roles
+- [ ] Global roles - 2
     - [ ] Admin
         - No restrictions - can modify any resource
         - Treat as `root`
         - Change potential Docks settings
-- [ ] Admin can create and manage teams
-- [ ] Team leader can add users to team
+- [ ] Admin can create and manage teams - 2
+- [ ] Team leader can add users to team - 2
 
 ## User Management Requirements
-- [ ] Create new users given `username/password`
-- [ ] User can change own password
-- [ ] Admin can change other's password
-- [ ] Delete user
+- [ ] Create new users given `username/password` - 0
+- [ ] User can change own password - 0
+- [ ] Admin can change other's password - 0
+- [ ] Delete user - 0
 
 ## [WIP] Derived component requirements
 ### Docks API
@@ -117,6 +115,8 @@ The purpose of this document is to explore the requirements of the project and p
 - [ ] Create stack file using text area [(deploy stack)](#deploy-stack)
 
 ## Design
+Design and implementation discussions.
+
 ### Configuring Stacks and Services
 One way is to provide a form for setting up and modifying stacks and services, however given the amount of options this would be unreasonable.
 
@@ -147,7 +147,9 @@ It will be most flexible to allow the user also to retrieve the stack file from 
 
 Error handling needs to be considered as well - the CLI is required on the host. Stack file errors need to be reported from the CLI to the user.
 
-See Updating stack for more detail.
+##### Derived requirements
+- [docks-api](#docks-api)
+- [docks-ui](#docks-ui)
 
 ### Deploy Service
 Due to the flexible configuration allowed for services, it would be easiest to also use stack files for deploying standalone services.
@@ -223,4 +225,3 @@ Then for simple changes a form can be presented. For example quick scaling or up
     - requires the user to rewrite existing docker-compose files into our form
     - is more user friendly as we can provide relevant constraints on data types - spinner for replicas, dropdown for mode etc
     - will require modeling the Docker API schema partially or fully. This is probably less complex than reverse engineering the schema. Although the inspect output still has to be reverse engineered for specific fields
-- TODO: discussion on this topic
