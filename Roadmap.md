@@ -1,12 +1,5 @@
-### TODO
-- [ ] Decide what information to display in the list view
-- [ ] Is a detailed view required? What information will be displayed?
-- [ ] Will we support updating services or should each Service be updating using
-      a Stack file?
-- [ ] `Docker Swarm Manager` or `Docker Swarm Visualiser` or both?
-- [ ] Document each item in the roadmap
-- [ ] Allocate items from roadmap to milestones
-----
+See the [Requirements and Design](https://github.com/TripleParity/docks/wiki/requirements-and-design) document for
+the latest requirements and roadmap. Note that it is still a WIP.
 
 - [X] Unit testing on Travis CI
 - [X] Build Docker images
@@ -30,7 +23,7 @@
   - [X] View a list of Services
   - [ ] View list of Tasks running in a Service
   - [ ] Create Service
-  - [ ] Remove Service
+  - [X] Remove Service
   - [X] View logs
   - [ ] Inspect Service
   - [ ] Update Service
