@@ -21,7 +21,7 @@ The purpose of this document is to explore the requirements of the project and p
 ### Create
 - [ ] [Deploy stack](#deploy-stack) - 0
 - [ ] [Deploy service](#deploy-service) - 0
-- [ ] Create network - 0
+- [ ] [Create network](#create-network) - 0
 - [ ] Create volume - 1
 - [ ] Pre configured stacks, EG: - 1
     - Traefik
@@ -225,3 +225,12 @@ Then for simple changes a form can be presented. For example quick scaling or up
     - requires the user to rewrite existing docker-compose files into our form
     - is more user friendly as we can provide relevant constraints on data types - spinner for replicas, dropdown for mode etc
     - will require modeling the Docker API schema partially or fully. This is probably less complex than reverse engineering the schema. Although the inspect output still has to be reverse engineered for specific fields
+
+### Create Network
+
+Some services require networks to exist before creating the service.
+These networks can be created by another stack/service or manually using the CLI.
+It will be more convenient to create the network apart from any service
+
+The problem I see with only allowing networks to be created through stack files
+is that they will be managed by compose. 
